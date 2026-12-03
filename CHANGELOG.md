@@ -1,3 +1,8 @@
+# 17.1.126120116 - December 2026 (release)
+
+- ✨ Improved the Formatted Editor to preserve custom column widths while the editor is open.
+- ✨ Added the ability to restore a Formatted Editor column's default width by double-clicking its resize handle.
+
 # 17.1.26101408 - October 2026 (release)
 
 - ✨ Improved the **Import Data Set** wizard with tooltips explaining each option.
