@@ -1,3 +1,8 @@
+# 17.1.126120116 - December 2026 (release)
+
+- 🐛 Fixed incorrect missing `host` warning for ADFzCC configurations in `zowe.config.json`
+  when the host is inherited from the default `base` profile.
+
 # 17.1.26101408 - October 2026 (release)
 
 - No changes.
